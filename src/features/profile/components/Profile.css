@@ -1,0 +1,146 @@
+.profile-setup {
+  padding: 28px;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+.profile-setup__title {
+  margin: 0;
+  color: #302d37;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 26px;
+  text-align: center;
+}
+
+.profile-setup__description {
+  margin: 10px 0 0;
+  color: #686570;
+  font-size: 10px;
+  line-height: 15px;
+  text-align: center;
+}
+
+.avatar-picker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 14px 0 16px;
+}
+
+.avatar-picker__input {
+  display: none;
+}
+
+.avatar-picker__button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  padding: 0;
+  overflow: visible;
+  border: 0;
+  border-radius: 50%;
+  background: #dedede;
+  color: #888888;
+  cursor: pointer;
+  font-size: 25px;
+}
+
+.avatar-picker__button:focus-visible {
+  outline: 2px solid #580b7b;
+  outline-offset: 3px;
+}
+
+.avatar-picker__preview {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatar-picker__add {
+  position: absolute;
+  right: -1px;
+  bottom: -1px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 15px;
+  height: 15px;
+  border: 1px solid #ffffff;
+  border-radius: 50%;
+  background: #302d37;
+  color: #ffffff;
+  font-size: 8px;
+}
+
+.avatar-picker__error {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  max-width: 100%;
+  margin: 0;
+  color: #d83933;
+  font-size: 10px;
+  line-height: 14px;
+}
+
+.avatar-picker__error i {
+  flex: 0 0 auto;
+  margin-top: 1px;
+}
+
+.profile-setup__form {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-setup__name-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.profile-setup__field {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 4px;
+  color: #302d37;
+  font-size: 9px;
+  line-height: 13px;
+}
+
+.profile-setup__field input::placeholder {
+  color: #777580;
+  opacity: 1;
+}
+
+.profile-setup__field > label {
+  color: #302d37;
+}
+
+.profile-setup__username {
+  margin-top: 14px;
+}
+
+.profile-setup__username-preview {
+  margin: 14px 0 14px;
+  color: #777580;
+  font-size: 8px;
+  line-height: 12px;
+  text-align: center;
+}
+
+.profile-setup__continue {
+  margin-top: 0;
+}
+
+@media (max-width: 420px) {
+  .profile-setup {
+    padding: 24px;
+  }
+}

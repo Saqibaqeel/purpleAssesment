@@ -1,0 +1,270 @@
+.registration {
+  padding: 32px 32px 20px;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+.registration__mark {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  background-color: #f5f5f6;
+  background-image: radial-gradient(#e3e3e5 1px, transparent 1px);
+  background-size: 4px 4px;
+}
+
+.registration__title {
+  margin: 0;
+  color: #24212b;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: center;
+}
+
+.registration__description {
+  margin: 4px 0 18px;
+  color: #686570;
+  font-size: 12px;
+  line-height: 18px;
+  text-align: center;
+}
+
+.registration__form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.registration__field-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: #302d37;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.registration__method-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #56535e;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 500;
+}
+
+.registration__method-toggle:hover {
+  color: #580b7b;
+}
+
+.registration__continue {
+  margin-top: 0;
+}
+
+.registration__continue:not(:disabled):hover {
+  background-color: #302d37;
+}
+
+.registration--password {
+  padding: 32px 36px 36px;
+}
+
+.registration--verification {
+  box-sizing: border-box;
+  min-height: 432px;
+  padding: 54px;
+}
+
+.registration__verification-title {
+  margin: 0 0 8px;
+  color: #302d37;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 28px;
+}
+
+.registration__verification-description {
+  margin: 0 0 28px;
+  color: #686570;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.registration__verification-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.registration__verification-resend {
+  margin: 26px 0 27px;
+  color: #686570;
+  font-size: 14px;
+  line-height: 20px;
+  text-align: center;
+}
+
+.registration__verification-resend span {
+  color: #302d37;
+}
+
+.registration__verify {
+  margin-top: 0;
+}
+
+.registration--verification .registration__back {
+  margin-bottom: 30px;
+}
+
+.registration__back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  margin: 0 0 16px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #686570;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.registration__email {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 42px;
+  margin-bottom: 18px;
+  padding: 0 12px;
+  border-radius: 7px;
+  background: #f1f0ed;
+  color: #302d37;
+  font-size: 11px;
+}
+
+.registration__edit {
+  padding: 4px 0 4px 12px;
+  border: 0;
+  background: transparent;
+  color: #17161b;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+}
+
+.registration__password-title {
+  margin: 0 0 4px;
+  color: #302d37;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 19px;
+}
+
+.registration__password-description {
+  margin: 0 0 17px;
+  color: #686570;
+  font-size: 11px;
+  line-height: 16px;
+}
+
+.registration__password-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.registration__password-visibility {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #56535e;
+  cursor: pointer;
+}
+
+.registration__forgot-password {
+  align-self: flex-end;
+  margin: 7px 0 18px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #17161b;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.registration__login {
+  margin-top: 0;
+}
+
+.registration__social {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px 32px 28px;
+  border-top: 1px solid #f0eff2;
+}
+
+.registration__social-button {
+  flex: none;
+}
+
+.registration__icon {
+  font-size: 14px;
+}
+
+.registration__google-icon {
+  color: #4285f4;
+}
+
+.registration__apple-icon {
+  color: #000000;
+}
+
+@media (max-width: 420px) {
+  .registration {
+    padding-right: 24px;
+    padding-left: 24px;
+  }
+
+  .registration--password {
+    padding-right: 24px;
+    padding-left: 24px;
+  }
+
+  .registration--verification {
+    min-height: 400px;
+    padding: 32px 24px;
+  }
+
+  .registration__verification-title {
+    font-size: 18px;
+    line-height: 24px;
+  }
+
+  .registration__verification-description {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .registration--verification .registration__back {
+    margin-bottom: 24px;
+  }
+
+  .registration__social {
+    padding-right: 24px;
+    padding-left: 24px;
+  }
+}

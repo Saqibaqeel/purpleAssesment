@@ -1,0 +1,102 @@
+.figma-navbar {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  background-color: #F5F5F5;
+  border-bottom: 1px solid #eeeeef;
+}
+
+.figma-navbar .navbar {
+  min-height: 76px;
+  padding: 12px 0;
+}
+
+.figma-navbar__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-right: 32px;
+}
+
+.figma-navbar__brand p {
+  margin: 0;
+}
+
+.figma-navbar__brand-mark {
+  display: inline-flex;
+  width: 36px;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background-color: #580b7b;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.figma-navbar__links {
+  align-items: center;
+  gap: 28px;
+}
+
+.figma-navbar__link {
+  padding: 8px 0 !important;
+  color: #25232a;
+}
+
+.figma-navbar__link:hover,
+.figma-navbar__link:focus-visible {
+  color: #580b7b;
+}
+
+.figma-navbar__link p {
+  margin: 0;
+}
+
+.figma-navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.figma-navbar__toggle {
+  border: 0;
+  box-shadow: none !important;
+}
+
+@media (max-width: 991.98px) {
+  .figma-navbar .navbar {
+    min-height: 68px;
+  }
+
+  .figma-navbar__collapse {
+    padding: 12px 0 4px;
+  }
+
+  .figma-navbar__links {
+    align-items: stretch;
+    gap: 2px;
+    margin: 0 0 12px;
+  }
+
+  .figma-navbar__link {
+    padding: 10px 0 !important;
+  }
+
+  .figma-navbar__actions {
+    padding-bottom: 8px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .figma-navbar .container {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  .figma-navbar__actions > button {
+    flex: 1;
+  }
+}
