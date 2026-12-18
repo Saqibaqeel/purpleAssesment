@@ -1,0 +1,53 @@
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #fff;
+}
+
+.dashboard-layout__content {
+  flex: 1;
+  min-width: 0;
+}
+
+.dashboard-section {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 28px 24px;
+  color: #24252b;
+}
+
+.dashboard-section__header h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 650;
+  letter-spacing: -0.5px;
+}
+
+.dashboard-section__header p {
+  margin: 4px 0 0;
+  color: #696a75;
+  font-size: 12px;
+}
+
+.dashboard-section__empty {
+  display: grid;
+  min-height: 220px;
+  margin-top: 20px;
+  place-content: center;
+  justify-items: center;
+  gap: 10px;
+  border: 1px solid #e5e5ea;
+  border-radius: 14px;
+  color: #777984;
+  text-align: center;
+}
+
+.dashboard-section__empty i {
+  font-size: 24px;
+}
+
+.dashboard-section__empty p {
+  margin: 0;
+  font-size: 13px;
+}

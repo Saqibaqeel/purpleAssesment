@@ -6,13 +6,23 @@ import WebsiteCustomizer from "./WebsiteCustomizer";
 import WebsitePreview from "./WebsitePreview";
 import { WEBSITE_COLORS, WEBSITE_FONTS } from "./websiteOptions";
 import "./Website.css";
+import { useNavigate } from "react-router-dom";
 
-const Website = ({ profile, onCompleteBuilding, onSkipDashboard }) => {
+const Website = ({ profile, }) => {
+  const navigate = useNavigate()
   const [selectedColor, setSelectedColor] = useState(WEBSITE_COLORS[0].value);
   const [selectedFont, setSelectedFont] = useState(WEBSITE_FONTS[0].name);
   const selectedFontOption = WEBSITE_FONTS.find(
     (font) => font.name === selectedFont,
   );
+  const onSkipDashboard =()=>{
+    navigate('/dashboard')
+   
+  }
+  const onCompleteBuilding =()=>{
+    navigate('/dashboard')
+   
+  }
 
   return (
     <main className="website-builder">

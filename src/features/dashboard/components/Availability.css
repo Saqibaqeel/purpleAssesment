@@ -1,0 +1,1146 @@
+.availability-page {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 24px 24px 100px;
+  color: #24252b;
+}
+
+.availability-page__top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 18px;
+}
+
+.availability-page__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0 0 13px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #686a74;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.availability-page__back i {
+  font-size: 9px;
+}
+
+.availability-page__title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 650;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+}
+
+.availability-page__subtitle {
+  margin: 3px 0 0;
+  color: #6d6e78;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.availability-page__actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 2px;
+}
+
+.availability-page__timezone {
+  display: flex;
+  height: 36px;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  border: 1px solid #e6e6eb;
+  border-radius: 8px;
+  background: #fff;
+  color: #555660;
+  font-size: 10px;
+}
+
+.availability-page__timezone > i:first-child {
+  font-size: 11px;
+}
+
+.availability-page__timezone > i:last-child {
+  font-size: 8px;
+}
+
+.availability-page__timezone select {
+  max-width: 125px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font-size: inherit;
+}
+
+.availability-page__save {
+  height: 36px;
+  padding: 0 15px;
+  border: 1px solid #17171b;
+  border-radius: 8px;
+  background: #17171b;
+  color: #fff;
+  cursor: pointer;
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.availability-page__save:disabled {
+  border-color: #efedeb;
+  background: #efedeb;
+  color: #a4a3ad;
+  cursor: not-allowed;
+}
+
+.availability-save-toast {
+  position: fixed;
+  z-index: 40;
+  bottom: 18px;
+  left: 50%;
+  display: flex;
+  max-width: calc(100vw - 32px);
+  min-height: 40px;
+  align-items: center;
+  gap: 10px;
+  padding: 0 15px;
+  border-radius: 9px;
+  background: #299765;
+  box-shadow: 0 5px 16px rgba(27, 27, 32, 0.2);
+  color: #fff;
+  font-size: 11px;
+  line-height: 1.4;
+  transform: translateX(-50%);
+}
+
+.availability-save-toast i {
+  flex: 0 0 auto;
+  font-size: 10px;
+}
+
+.availability-leave-dialog__backdrop {
+  position: fixed;
+  z-index: 70;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgba(31, 29, 34, 0.46);
+}
+
+.availability-leave-dialog {
+  width: min(100%, 495px);
+  padding: 25px 26px 18px;
+  border: 1px solid #e8e8ec;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 16px 40px rgba(27, 27, 32, 0.2);
+}
+
+.availability-leave-dialog h2 {
+  margin: 0;
+  color: #24252b;
+  font-size: 20px;
+  font-weight: 650;
+  letter-spacing: -0.3px;
+  line-height: 1.35;
+}
+
+.availability-leave-dialog > p {
+  margin: 13px 0 17px;
+  color: #666771;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.availability-leave-dialog__actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+}
+
+.availability-leave-dialog__actions button {
+  min-height: 46px;
+  border: 1px solid #e1e1e6;
+  border-radius: 12px;
+  background: #fff;
+  color: #27282e;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.availability-leave-dialog__actions .availability-leave-dialog__save {
+  border-color: #19191d;
+  background: #19191d;
+  color: #fff;
+}
+
+.availability-leave-dialog__actions button:disabled,
+.availability-leave-dialog__keep-editing:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.availability-leave-dialog__keep-editing {
+  display: block;
+  margin: 14px auto 0;
+  padding: 2px 8px;
+  border: 0;
+  background: transparent;
+  color: #3b3c44;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.availability-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.68fr) minmax(250px, 0.92fr);
+  align-items: start;
+  gap: 14px;
+}
+
+.availability-card {
+  border: 1px solid #e5e5ea;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.availability-card__header {
+  padding: 16px 16px 11px;
+}
+
+.availability-card__header h2 {
+  margin: 0;
+  color: #25262c;
+  font-size: 11px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+.availability-card__header p {
+  margin: 3px 0 0;
+  color: #70717a;
+  font-size: 9px;
+  line-height: 1.45;
+}
+
+.availability-weekly {
+  padding-bottom: 11px;
+}
+
+.availability-weekly__days {
+  padding: 0 14px;
+}
+
+.availability-day {
+  display: grid;
+  grid-template-columns: minmax(88px, 0.62fr) minmax(0, 1.72fr) 30px;
+  min-height: 46px;
+  align-items: center;
+  gap: 6px;
+  border-bottom: 1px solid #eeeeF1;
+}
+
+.availability-day:last-child {
+  border-bottom: 0;
+}
+
+.availability-day__name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #292a30;
+  cursor: pointer;
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.availability-day__name input {
+  width: 13px;
+  height: 13px;
+  flex: 0 0 13px;
+  margin: 0;
+  accent-color: #1c1c20;
+  cursor: pointer;
+}
+
+.availability-day__slots {
+  display: flex;
+  min-width: 0;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+
+.availability-slot {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 4px;
+  border: 1px solid #e5e5ea;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.availability-time-picker {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.availability-time-picker__trigger {
+  display: flex;
+  width: 76px;
+  height: 26px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  padding: 0 6px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: #303138;
+  cursor: pointer;
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+.availability-time-picker__trigger i {
+  color: #777984;
+  font-size: 7px;
+}
+
+.availability-time-picker__menu {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 5px);
+  left: -5px;
+  width: 224px;
+  padding: 6px;
+  border: 1px solid #e7e7eb;
+  border-radius: 11px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(27, 27, 32, 0.16);
+}
+
+.availability-time-picker__options {
+  max-height: 218px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: #d3d3d9 transparent;
+  scrollbar-width: thin;
+}
+
+.availability-time-picker__option {
+  display: flex;
+  width: 100%;
+  min-height: 34px;
+  align-items: center;
+  gap: 10px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 7px;
+  background: #fff;
+  color: #292a30;
+  cursor: pointer;
+  font-size: 13px;
+  text-align: left;
+}
+
+.availability-time-picker__option:hover:not(:disabled) {
+  background: #f7f7f8;
+}
+
+.availability-time-picker__option--selected,
+.availability-time-picker__option--selected:hover {
+  background: #f1f0ee;
+  font-weight: 650;
+}
+
+.availability-time-picker__option:disabled {
+  color: #bfc0c6;
+  cursor: not-allowed;
+}
+
+.availability-time-picker__in-use {
+  margin-left: auto;
+  color: #bfc0c6;
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.availability-time-picker__option > .fa-check {
+  margin-left: auto;
+  color: #777984;
+  font-size: 11px;
+}
+
+.availability-time-picker__hint {
+  margin: 6px 3px 1px;
+  padding: 7px 3px 1px;
+  border-top: 1px solid #ededf0;
+  color: #858690;
+  font-size: 10px;
+  line-height: 1.35;
+}
+
+.availability-slot__separator {
+  color: #8b8c95;
+  font-size: 10px;
+}
+
+.availability-slot__remove,
+.availability-day__add {
+  display: grid;
+  width: 20px;
+  height: 22px;
+  flex: 0 0 20px;
+  place-items: center;
+  border: 1px solid #e5e5ea;
+  border-radius: 5px;
+  background: #fff;
+  color: #686a74;
+  cursor: pointer;
+  font-size: 9px;
+}
+
+.availability-day__unavailable {
+  color: #858690;
+  font-size: 9px;
+}
+
+.availability-day__copy {
+  padding: 5px 0;
+  border: 0;
+  background: transparent;
+  color: #71727c;
+  cursor: pointer;
+  font-size: 9px;
+  text-align: right;
+}
+
+.availability-day__copy:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.availability-weekly__note {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  margin: 11px 12px 0;
+  padding: 10px 11px;
+  border-radius: 7px;
+  background: #f5f5f7;
+  color: #666771;
+  font-size: 9px;
+  line-height: 1.45;
+}
+
+.availability-weekly__note i {
+  flex: 0 0 auto;
+  margin-top: 1px;
+  font-size: 10px;
+}
+
+.availability-side {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.availability-unavailable {
+  padding-bottom: 11px;
+}
+
+.availability-unavailable__list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 0 11px;
+}
+
+.availability-unavailable__item {
+  display: flex;
+  min-height: 40px;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 8px;
+  border-radius: 7px;
+  background: #f4f4f6;
+}
+
+.availability-unavailable__date {
+  display: flex;
+  min-width: 28px;
+  flex-direction: column;
+  align-items: center;
+  color: #676873;
+  font-size: 8px;
+  line-height: 1.2;
+}
+
+.availability-unavailable__date strong {
+  color: #303138;
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.availability-unavailable__details {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.availability-unavailable__details strong {
+  overflow: hidden;
+  color: #33343a;
+  font-size: 9px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.availability-unavailable__details span {
+  color: #7b7c85;
+  font-size: 8px;
+}
+
+.availability-unavailable__remove {
+  padding: 3px;
+  border: 0;
+  background: transparent;
+  color: #8b8c94;
+  cursor: pointer;
+  font-size: 10px;
+}
+
+.availability-unavailable__add {
+  display: flex;
+  width: calc(100% - 22px);
+  min-height: 32px;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin: 7px 11px 0;
+  border: 1px solid #e5e5ea;
+  border-radius: 7px;
+  background: #fff;
+  color: #34353b;
+  cursor: pointer;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.availability-unavailable__add i {
+  font-size: 9px;
+}
+
+.availability-rules {
+  padding-bottom: 11px;
+}
+
+.availability-rules .availability-card__header {
+  padding-bottom: 7px;
+}
+
+.availability-rules__list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 0 11px;
+}
+
+.availability-rules__list label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  color: #34353b;
+  font-size: 9px;
+}
+
+.availability-rules__list select {
+  max-width: 105px;
+  padding: 5px 7px;
+  border: 0;
+  border-radius: 6px;
+  outline-color: #a4a5ac;
+  background: #f3f3f5;
+  color: #303138;
+  cursor: pointer;
+  font-size: 9px;
+}
+
+.availability-rules__reset {
+  align-self: flex-start;
+  margin-top: 1px;
+  padding: 2px 0;
+  border: 0;
+  background: transparent;
+  color: #4a4b53;
+  cursor: pointer;
+  font-size: 9px;
+}
+
+.availability-link {
+  position: fixed;
+  z-index: 3;
+  right: 18px;
+  bottom: 14px;
+  display: flex;
+  min-height: 46px;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 8px 6px 12px;
+  border: 1px solid #eeeeF1;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 4px 18px rgba(24, 24, 30, 0.12);
+  color: #34353b;
+}
+
+.availability-link > i {
+  color: #72737d;
+  font-size: 11px;
+}
+
+.availability-link__label {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 1px;
+  font-size: 8px;
+  line-height: 1.3;
+}
+
+.availability-link__label strong {
+  color: #25262c;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.availability-link__error {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 6px);
+  width: max-content;
+  max-width: 220px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: #292a30;
+  color: #fff;
+  font-size: 10px;
+}
+
+.availability-link button,
+.availability-link a {
+  display: inline-flex;
+  height: 28px;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 0 11px;
+  border: 1px solid #e9e9ed;
+  border-radius: 14px;
+  background: #fff;
+  color: #303138;
+  cursor: pointer;
+  font-size: 9px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.availability-link a {
+  border-color: #17171b;
+  background: #17171b;
+  color: #fff;
+}
+
+.availability-link a i {
+  font-size: 9px;
+}
+
+.availability-copy-dialog__backdrop {
+  position: fixed;
+  z-index: 50;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgba(26, 26, 31, 0.06);
+}
+
+.availability-copy-dialog {
+  width: min(100%, 332px);
+  padding: 17px 18px 15px;
+  border: 1px solid #e8e8ec;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 12px 32px rgba(27, 27, 32, 0.2);
+}
+
+.availability-copy-dialog h2 {
+  margin: 0;
+  color: #24252b;
+  font-size: 16px;
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+.availability-copy-dialog__summary {
+  margin: 8px 0 10px;
+  color: #6d6e78;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.availability-copy-dialog__days {
+  display: flex;
+  flex-direction: column;
+}
+
+.availability-copy-dialog__day {
+  display: flex;
+  min-height: 38px;
+  align-items: center;
+  gap: 11px;
+  color: #34353d;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.availability-copy-dialog__day input {
+  width: 21px;
+  height: 21px;
+  flex: 0 0 21px;
+  margin: 0;
+  accent-color: #19191d;
+  cursor: pointer;
+}
+
+.availability-copy-dialog__enable-note {
+  margin-left: auto;
+  color: #858690;
+  font-size: 11px;
+}
+
+.availability-copy-dialog__note {
+  margin: 3px 0 13px;
+  color: #858690;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.availability-copy-dialog__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.availability-copy-dialog__actions button {
+  min-height: 39px;
+  padding: 0 15px;
+  border: 1px solid #e2e2e7;
+  border-radius: 11px;
+  background: #fff;
+  color: #282930;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.availability-copy-dialog__actions .availability-copy-dialog__confirm {
+  border-color: #19191d;
+  background: #19191d;
+  color: #fff;
+}
+
+.availability-copy-dialog__actions .availability-copy-dialog__confirm:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.availability-unavailable-dialog__backdrop {
+  position: fixed;
+  z-index: 60;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 12px;
+  background: rgba(25, 25, 30, 0.42);
+}
+
+.availability-unavailable-dialog {
+  width: min(100%, 350px);
+  max-height: calc(100vh - 24px);
+  overflow-y: auto;
+  padding: 15px 16px 13px;
+  border: 1px solid #e8e8ec;
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: 0 12px 32px rgba(27, 27, 32, 0.22);
+}
+
+.availability-unavailable-dialog__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.availability-unavailable-dialog__header h2 {
+  margin: 0;
+  color: #24252b;
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+.availability-unavailable-dialog__header p {
+  margin: 3px 0 0;
+  color: #777984;
+  font-size: 9px;
+  line-height: 1.4;
+}
+
+.availability-unavailable-dialog__header > button {
+  display: grid;
+  width: 22px;
+  height: 22px;
+  flex: 0 0 22px;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  color: #777984;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.availability-calendar {
+  margin-top: 10px;
+  padding: 8px 9px 7px;
+  border: 1px solid #e7e7ec;
+  border-radius: 10px;
+}
+
+.availability-calendar__header {
+  display: flex;
+  height: 24px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.availability-calendar__header h3 {
+  margin: 0;
+  color: #292a30;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.availability-calendar__header button {
+  display: grid;
+  width: 22px;
+  height: 22px;
+  place-items: center;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: #737580;
+  cursor: pointer;
+  font-size: 8px;
+}
+
+.availability-calendar__header button:hover {
+  background: #f3f3f5;
+}
+
+.availability-calendar__grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  justify-items: center;
+  gap: 2px 0;
+  margin-top: 3px;
+}
+
+.availability-calendar__weekday {
+  display: grid;
+  height: 20px;
+  place-items: center;
+  color: #858690;
+  font-size: 8px;
+}
+
+.availability-calendar__blank,
+.availability-calendar__date {
+  display: grid;
+  width: 100%;
+  max-width: 35px;
+  height: 28px;
+  place-items: center;
+}
+
+.availability-calendar__date {
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: #34353b;
+  cursor: pointer;
+  font-size: 9px;
+}
+
+.availability-calendar__date:hover:not(:disabled):not(
+    .availability-calendar__date--selected
+  ) {
+  background: #f5f5f7;
+}
+
+.availability-calendar__date--selected {
+  background: #1b1b20;
+  color: #fff;
+  font-weight: 600;
+}
+
+.availability-calendar__date--in-range {
+  border-radius: 0;
+  background: #ededef;
+  color: #292a30;
+}
+
+.availability-calendar__date--selected:hover {
+  background: #1b1b20;
+}
+
+.availability-calendar__date--unavailable,
+.availability-calendar__date--unavailable:disabled {
+  background: transparent;
+  color: #b6b7bf;
+  cursor: not-allowed;
+}
+
+.availability-calendar__unavailable-note {
+  margin: 4px 0 0;
+  color: #858690;
+  font-size: 8px;
+  line-height: 1.35;
+}
+
+.availability-unavailable-dialog__summary {
+  display: flex;
+  min-height: 31px;
+  align-items: center;
+  gap: 7px;
+  margin: 9px 0;
+  padding: 0 9px;
+  border-radius: 7px;
+  background: #f2f2f4;
+  color: #41424a;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.availability-unavailable-dialog__summary i {
+  color: #747580;
+  font-size: 9px;
+}
+
+.availability-unavailable-dialog__note {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: #45464e;
+  font-size: 8px;
+  font-weight: 600;
+}
+
+.availability-unavailable-dialog__note input {
+  width: 100%;
+  height: 31px;
+  padding: 0 9px;
+  border: 1px solid #e1e1e6;
+  border-radius: 7px;
+  outline-color: #9c9da5;
+  color: #34353b;
+  font-size: 9px;
+  font-weight: 400;
+}
+
+.availability-unavailable-dialog__conflicts {
+  margin-top: 9px;
+  padding: 9px 10px;
+  border-radius: 9px;
+  background: #fff2df;
+  color: #373238;
+}
+
+.availability-unavailable-dialog__conflicts h3 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 7px;
+  color: #a45b0e;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.availability-unavailable-dialog__conflicts h3 i {
+  font-size: 9px;
+}
+
+.availability-unavailable-dialog__conflicts p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 7px;
+  margin: 0 0 4px;
+  font-size: 8px;
+  line-height: 1.35;
+}
+
+.availability-unavailable-dialog__conflicts p strong {
+  font-weight: 600;
+}
+
+.availability-unavailable-dialog__conflicts p span {
+  color: #5f5c60;
+}
+
+.availability-unavailable-dialog__conflicts small {
+  display: block;
+  margin-top: 6px;
+  color: #8d5b2b;
+  font-size: 8px;
+  line-height: 1.4;
+}
+
+.availability-unavailable-dialog__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 7px;
+  margin-top: 10px;
+}
+
+.availability-unavailable-dialog__actions button {
+  min-height: 31px;
+  padding: 0 12px;
+  border: 1px solid #e1e1e6;
+  border-radius: 8px;
+  background: #fff;
+  color: #34353b;
+  cursor: pointer;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.availability-unavailable-dialog__actions
+  .availability-unavailable-dialog__confirm {
+  border-color: #19191d;
+  background: #19191d;
+  color: #fff;
+}
+
+.availability-unavailable-dialog__actions
+  .availability-unavailable-dialog__confirm:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.visually-hidden {
+  position: absolute;
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@media (max-width: 980px) {
+  .availability-layout {
+    grid-template-columns: minmax(0, 1.4fr) minmax(215px, 0.9fr);
+  }
+
+  .availability-page {
+    padding-right: 14px;
+    padding-left: 14px;
+  }
+
+  .availability-time-picker__trigger {
+    width: 68px;
+  }
+}
+
+@media (max-width: 760px) {
+  .availability-page__top {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .availability-page__actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .availability-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .availability-weekly {
+    order: 0;
+  }
+
+  .availability-side {
+    order: 1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .availability-time-picker__trigger {
+    width: 76px;
+  }
+}
+
+@media (max-width: 520px) {
+  .availability-side {
+    grid-template-columns: 1fr;
+  }
+
+  .availability-day {
+    grid-template-columns: 88px minmax(0, 1fr) 25px;
+    gap: 3px;
+  }
+
+  .availability-day__name {
+    gap: 5px;
+    font-size: 9px;
+  }
+
+  .availability-time-picker__trigger {
+    width: 68px;
+  }
+
+  .availability-link {
+    right: 10px;
+    bottom: 10px;
+  }
+}

@@ -13,7 +13,7 @@ const WebsiteActions = ({ onComplete, onSkip }) => (
         height: "42px",
         padding: "0 16px",
         borderRadius: "7px",
-        backgroundColor: "#5b30ff",
+        backgroundColor: "#592EFF",
       }}
       onClick={onComplete}
     />
