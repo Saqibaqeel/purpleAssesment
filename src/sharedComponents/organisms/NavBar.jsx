@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 import MButton from "../molecules/MButton";
 import AuthModal from "../molecules/AuthModal";
 import Typography from "../atoms/Typography";
@@ -14,6 +15,7 @@ const NAV_LINKS = [
 ];
 
 const NavBar = () => {
+  const navigate = useNavigate();
   const [menuOpen, setMenuOpen] = useState(false);
   const [authModalOpen, setAuthModalOpen] = useState(false);
   const [profileSetup, setProfileSetup] = useState(false);
@@ -117,7 +119,12 @@ const NavBar = () => {
         }
       >
         {profileSetup ? (
-          <Profile onComplete={() => setAuthModalOpen(false)} />
+          <Profile
+            onComplete={(profile) => {
+              setAuthModalOpen(false);
+              navigate("/website", { state: { profile } });
+            }}
+          />
         ) : (
           <Registration
             onContinue={handleAuthContinue}
