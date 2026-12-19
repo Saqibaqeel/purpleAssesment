@@ -327,13 +327,31 @@ const Registration = ({
           className="registration__social-button"
           title="Sign in with Google"
           variant="outlined"
-          color="primary"
+          color="grey"
           textColor="#302D37"
           startIcon={
-            <i
-              className="registration__icon registration__google-icon fa-brands fa-google"
+            <svg
+              className="registration__icon registration__google-icon"
+              viewBox="0 0 24 24"
               aria-hidden="true"
-            />
+            >
+              <path
+                fill="#4285F4"
+                d="M24 12.27c0-.79-.07-1.55-.2-2.27H12v4.3h6.72c-.29 1.4-1.1 2.58-2.31 3.38v2.82h3.74c2.19-2.02 3.45-5 3.45-8.23z"
+              />
+              <path
+                fill="#34A853"
+                d="M12 24c3.12 0 5.73-1.04 7.64-2.82l-3.74-2.82c-1.04.7-2.37 1.12-3.9 1.12-3.01 0-5.56-2.03-6.47-4.77H1.67v2.91A12 12 0 0 0 12 24z"
+              />
+              <path
+                fill="#FBBC05"
+                d="M5.53 14.71a7.2 7.2 0 0 1 0-4.6V7.2H1.67a12 12 0 0 0 0 10.66l3.86-3.15z"
+              />
+              <path
+                fill="#EA4335"
+                d="M12 4.75c1.7 0 3.22.58 4.42 1.72l3.31-3.31C17.73 1.21 15.12 0 12 0A12 12 0 0 0 1.67 6.09l3.86 3.02C6.44 6.78 8.99 4.75 12 4.75z"
+              />
+            </svg>
           }
           size="small"
           fullWidth
@@ -343,7 +361,7 @@ const Registration = ({
             padding: "0 12px",
             border: "1px solid #E6E4E9",
             borderRadius: "8px",
-            backgroundColor: "#FFFFFF",
+            backgroundColor: "#F5F5F5",
           }}
           textStyle={{ fontSize: "11px", fontWeight: 600 }}
         />
@@ -351,7 +369,7 @@ const Registration = ({
           className="registration__social-button"
           title="Sign in with Apple"
           variant="outlined"
-          color="primary"
+          color="grey"
           textColor="#302D37"
           startIcon={
             <i
@@ -367,7 +385,7 @@ const Registration = ({
             padding: "0 12px",
             border: "1px solid #E6E4E9",
             borderRadius: "8px",
-            backgroundColor: "#FFFFFF",
+            backgroundColor: "#F5F5F5",
           }}
           textStyle={{ fontSize: "11px", fontWeight: 600 }}
         />

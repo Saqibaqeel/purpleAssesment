@@ -226,7 +226,9 @@
 }
 
 .registration__google-icon {
-  color: #4285f4;
+  width: 14px;
+  height: 14px;
+  flex: none;
 }
 
 .registration__apple-icon {

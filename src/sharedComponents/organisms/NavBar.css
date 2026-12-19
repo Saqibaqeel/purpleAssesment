@@ -11,6 +11,13 @@
   padding: 12px 0;
 }
 
+.figma-navbar .container {
+  max-width: none;
+  width: 100%;
+  padding-right: 24px;
+  padding-left: 24px;
+}
+
 .figma-navbar__brand {
   display: inline-flex;
   align-items: center;
@@ -39,6 +46,7 @@
 .figma-navbar__links {
   align-items: center;
   gap: 28px;
+  margin-left: auto;
 }
 
 .figma-navbar__link {
@@ -59,6 +67,7 @@
   display: flex;
   align-items: center;
   gap: 12px;
+  margin-right: 0;
 }
 
 .figma-navbar__toggle {
@@ -87,6 +96,7 @@
 
   .figma-navbar__actions {
     padding-bottom: 8px;
+    margin-right: 0;
   }
 }
 

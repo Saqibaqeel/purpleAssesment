@@ -1,6 +1,6 @@
 export const COLORS = {
   primary: "#580B7B",
-  secondary: "#5F5F69",
+  secondary: "#FAFAF8",
   info: "#580B7B",
   success: "#339933",
   error: "#DB332E",
