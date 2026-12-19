@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useDashboardNavigation } from "./DashboardNavigationContext";
+import UpcommingCalls from "./UpcommingCalls";
 import "./Availability.css";
 
 const weekdays = [
@@ -940,6 +941,7 @@ const Availability = () => {
   const [rules, setRules] = useState(recommendedRules);
   const [saved, setSaved] = useState(false);
   const [saving, setSaving] = useState(false);
+  const [showUpcomingCalls, setShowUpcomingCalls] = useState(false);
   const [leaveDialogOpen, setLeaveDialogOpen] = useState(false);
   const [pendingNavigation, setPendingNavigation] = useState(null);
   const [saveToastVisible, setSaveToastVisible] = useState(false);
@@ -1200,6 +1202,14 @@ const Availability = () => {
     onCopy: openCopyDialog,
   };
 
+  if (showUpcomingCalls) {
+    return (
+      <main className="dashboard-layout__content">
+        <UpcommingCalls />
+      </main>
+    );
+  }
+
   return (
     <main className="dashboard-layout__content">
       <section className="availability-page" aria-labelledby="availability-title">
@@ -1211,7 +1221,7 @@ const Availability = () => {
           }}
           saved={saved}
           saving={saving}
-          onSave={saveAvailability}
+          onSave={() => saveAvailability(() => setShowUpcomingCalls(true))}
           onBack={requestLeave}
         />
 
